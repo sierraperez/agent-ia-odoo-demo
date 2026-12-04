@@ -1,0 +1,28 @@
+# Local demo: Odoo 18 + Postgres. Start: docker compose up -d  ->  http://localhost:8069 (admin / admin)
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: odoo
+      POSTGRES_PASSWORD: odoo
+      POSTGRES_DB: postgres
+    volumes:
+      - db-data:/var/lib/postgresql/data
+
+  odoo:
+    image: odoo:18.0
+    depends_on: [db]
+    ports:
+      - "8069:8069"
+    environment:
+      HOST: db
+      USER: odoo
+      PASSWORD: odoo
+    # First start creates the "mobilis" database with Sales + Inventory, without Odoo's own demo data.
+    command: ["--", "-d", "mobilis", "-i", "sale_management,stock", "--without-demo=all", "--db-filter=^mobilis$"]
+    volumes:
+      - odoo-data:/var/lib/odoo
+
+volumes:
+  db-data:
+  odoo-data:

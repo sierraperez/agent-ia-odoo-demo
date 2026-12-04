@@ -1,0 +1,84 @@
+{
+  "_note": "Fictitious store 'Mobilis'. Real model names, invented prices and stock. Prices in EUR TTC. Each attribute value maps to the price it adds. 'stock' = units per variant (values joined by ' / ', in attribute order); missing variants get 'default_stock'.",
+  "company": { "name": "Mobilis", "city": "Créteil", "country": "FR" },
+  "products": [
+    {
+      "name": "iPhone 17", "brand": "Apple", "category": "Smartphones", "price": 969,
+      "attributes": { "Capacité": { "256 Go": 0, "512 Go": 250 }, "Couleur": { "Noir": 0, "Blanc": 0, "Bleu brume": 0, "Lavande": 0, "Sauge": 0 } },
+      "default_stock": 4,
+      "stock": { "256 Go / Noir": 12, "256 Go / Bleu brume": 0, "512 Go / Lavande": 0, "512 Go / Sauge": 1 }
+    },
+    {
+      "name": "iPhone 17 Pro", "brand": "Apple", "category": "Smartphones", "price": 1329,
+      "attributes": { "Capacité": { "256 Go": 0, "512 Go": 250, "1 To": 500 }, "Couleur": { "Argent": 0, "Bleu intense": 0, "Orange cosmique": 0 } },
+      "default_stock": 3,
+      "stock": { "256 Go / Orange cosmique": 0, "1 To / Argent": 1, "256 Go / Bleu intense": 7 }
+    },
+    {
+      "name": "iPhone 16", "brand": "Apple", "category": "Smartphones", "price": 869,
+      "attributes": { "Capacité": { "128 Go": 0, "256 Go": 130 }, "Couleur": { "Noir": 0, "Blanc": 0, "Rose": 0, "Bleu outremer": 0 } },
+      "default_stock": 5,
+      "stock": { "128 Go / Rose": 0 }
+    },
+    {
+      "name": "iPhone 16e", "brand": "Apple", "category": "Smartphones", "price": 669,
+      "attributes": { "Capacité": { "128 Go": 0, "256 Go": 130 }, "Couleur": { "Noir": 0, "Blanc": 0 } },
+      "default_stock": 8, "stock": {}
+    },
+    {
+      "name": "Galaxy S25", "brand": "Samsung", "category": "Smartphones", "price": 899,
+      "attributes": { "Capacité": { "128 Go": 0, "256 Go": 60 }, "Couleur": { "Noir": 0, "Bleu glacier": 0, "Menthe": 0 } },
+      "default_stock": 4,
+      "stock": { "128 Go / Bleu glacier": 0, "256 Go / Bleu glacier": 0 }
+    },
+    {
+      "name": "Galaxy A56", "brand": "Samsung", "category": "Smartphones", "price": 449,
+      "attributes": { "Capacité": { "128 Go": 0, "256 Go": 50 }, "Couleur": { "Graphite": 0, "Gris clair": 0, "Rose": 0 } },
+      "default_stock": 9, "stock": {}
+    },
+    {
+      "name": "Pixel 10", "brand": "Google", "category": "Smartphones", "price": 899,
+      "attributes": { "Capacité": { "128 Go": 0, "256 Go": 100 }, "Couleur": { "Obsidienne": 0, "Indigo": 0, "Citron": 0 } },
+      "default_stock": 2, "stock": { "256 Go / Citron": 0 }
+    },
+    {
+      "name": "MacBook Air 13\" M4", "brand": "Apple", "category": "Ordinateurs", "price": 1199,
+      "attributes": { "Mémoire": { "16 Go": 0, "24 Go": 230 }, "Stockage": { "256 Go": 0, "512 Go": 230 }, "Couleur": { "Minuit": 0, "Argent": 0, "Bleu ciel": 0 } },
+      "default_stock": 2,
+      "stock": { "16 Go / 256 Go / Minuit": 6, "24 Go / 512 Go / Bleu ciel": 0 }
+    },
+    {
+      "name": "MacBook Pro 14\" M5", "brand": "Apple", "category": "Ordinateurs", "price": 1899,
+      "attributes": { "Mémoire": { "16 Go": 0, "24 Go": 230 }, "Stockage": { "512 Go": 0, "1 To": 230 }, "Couleur": { "Noir sidéral": 0, "Argent": 0 } },
+      "default_stock": 1, "stock": { "16 Go / 512 Go / Noir sidéral": 3 }
+    },
+    {
+      "name": "iPad Air 11\" M3", "brand": "Apple", "category": "Tablettes", "price": 699,
+      "attributes": { "Capacité": { "128 Go": 0, "256 Go": 130 }, "Couleur": { "Gris sidéral": 0, "Bleu": 0, "Mauve": 0, "Lumière stellaire": 0 } },
+      "default_stock": 3, "stock": {}
+    },
+    {
+      "name": "Dell XPS 13", "brand": "Dell", "category": "Ordinateurs", "price": 1299,
+      "attributes": { "Mémoire": { "16 Go": 0, "32 Go": 200 }, "Stockage": { "512 Go": 0, "1 To": 150 } },
+      "default_stock": 2, "stock": { "32 Go / 1 To": 0 }
+    },
+    {
+      "name": "Lenovo ThinkPad E14", "brand": "Lenovo", "category": "Ordinateurs", "price": 899,
+      "attributes": { "Mémoire": { "16 Go": 0, "32 Go": 150 }, "Stockage": { "512 Go": 0, "1 To": 100 } },
+      "default_stock": 4, "stock": {}
+    },
+    {
+      "name": "AirPods Pro 3", "brand": "Apple", "category": "Accessoires", "price": 249,
+      "attributes": {}, "default_stock": 15, "stock": {}
+    },
+    {
+      "name": "Chargeur USB-C 20 W", "brand": "Apple", "category": "Accessoires", "price": 25,
+      "attributes": {}, "default_stock": 40, "stock": {}
+    },
+    {
+      "name": "Coque transparente MagSafe", "brand": "Apple", "category": "Accessoires", "price": 59,
+      "attributes": { "Modèle": { "iPhone 17": 0, "iPhone 17 Pro": 0, "iPhone 16": 0 } },
+      "default_stock": 10, "stock": { "iPhone 17 Pro": 0 }
+    }
+  ]
+}

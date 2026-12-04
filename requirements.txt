@@ -1,0 +1,8 @@
+python-dotenv
+pytest
+langgraph
+langchain-anthropic
+langchain-mcp-adapters
+mcp
+fastapi
+uvicorn
