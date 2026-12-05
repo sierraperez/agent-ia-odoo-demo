@@ -65,7 +65,14 @@ def text_of(message: AIMessage) -> str:
 
 
 def short(content) -> str:
+    """A tool result as one readable line for the trace panel: the text of MCP content blocks, compact JSON."""
+    if isinstance(content, list):
+        content = "".join(b.get("text", "") if isinstance(b, dict) else str(b) for b in content)
     raw = content if isinstance(content, str) else json.dumps(content, ensure_ascii=False)
+    try:
+        raw = json.dumps(json.loads(raw), ensure_ascii=False, separators=(", ", ": "))
+    except ValueError:
+        pass
     return raw if len(raw) <= 400 else raw[:400] + "…"
 
 

@@ -20,6 +20,14 @@ def seed(odoo: Odoo, catalogue: dict) -> None:
     company = catalogue["company"]
     odoo.write("res.company", [1], {"name": company["name"], "city": company["city"]})
 
+    # A French store sells in euros: activate EUR and use it for the company and the price lists.
+    eur = odoo.search_read("res.currency", [("name", "=", "EUR"), ("active", "in", [True, False])], ["id"], limit=1)[0]["id"]
+    odoo.write("res.currency", [eur], {"active": True})
+    odoo.write("res.company", [1], {"currency_id": eur})
+    pricelists = [p["id"] for p in odoo.search_read("product.pricelist", [], ["id"])]
+    if pricelists:
+        odoo.write("product.pricelist", pricelists, {"currency_id": eur})
+
     root = get_or_create(odoo, "product.category", [("name", "=", "Mobilis"), ("parent_id", "=", False)], {"name": "Mobilis"})
     stock_location = odoo.search_read("stock.warehouse", [], ["lot_stock_id"], limit=1)[0]["lot_stock_id"][0]
 
